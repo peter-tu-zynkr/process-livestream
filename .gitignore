@@ -1,0 +1,10 @@
+# Data files — keep structure, exclude content
+knowledge-base/qa-master.md
+_matrix.md
+_sourcing-log.md
+
+# Processed transcripts
+processed-transcript/
+
+# OS
+.DS_Store
